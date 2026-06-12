@@ -232,7 +232,7 @@ function Step3({
   return (
     <div style={{ animation: "step-in .25s ease both" }}>
       <p className="mb-4 text-[12.5px] text-stone-400 dark:text-white/35">
-        Выберите хотя бы 2 — Birge AI будет подбирать пулы под ваши интересы
+        Выберите хотя бы 2 — IntentGrid AI будет подбирать пулы под ваши интересы
       </p>
       <div className="flex flex-wrap gap-2.5">
         {INTERESTS.map(interest => {
@@ -269,9 +269,9 @@ function Step3({
 const TOTAL_STEPS = 3;
 
 const STEP_META = [
-  { step: 1, title: "Как вас зовут?",        subtitle: "Это поможет персонализировать Birge под вас" },
+  { step: 1, title: "Как вас зовут?",        subtitle: "Это поможет персонализировать IntentGrid под вас" },
   { step: 2, title: "Ваш город",              subtitle: "Пулы формируются по регионам для быстрой доставки" },
-  { step: 3, title: "Ваши интересы",          subtitle: "AI-помощник Birge настроится под ваш стиль" },
+  { step: 3, title: "Ваши интересы",          subtitle: "AI-помощник IntentGrid настроится под ваш стиль" },
 ];
 
 export default function OnboardingPage() {
@@ -362,7 +362,7 @@ export default function OnboardingPage() {
               {/* Brand */}
               <div className="flex items-center gap-1.5">
                 <div className="flex h-6 w-6 items-center justify-center rounded-lg bg-[#FF6363] text-[11px] font-bold text-white">B</div>
-                <span className="text-[12px] font-semibold text-stone-500 dark:text-white/40">Birge</span>
+                <span className="text-[12px] font-semibold text-stone-500 dark:text-white/40">IntentGrid</span>
               </div>
             </div>
 

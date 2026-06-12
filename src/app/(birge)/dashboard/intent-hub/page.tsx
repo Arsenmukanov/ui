@@ -361,7 +361,7 @@ export default function IntentHubPage() {
                 <div className="flex h-5 w-5 items-center justify-center rounded-md bg-[#a78bfa]/15">
                   <span className="text-[11px]">🤖</span>
                 </div>
-                <span className="font-mono text-[10.5px] text-[#a78bfa]/70 uppercase tracking-widest">Birge AI · Llama</span>
+                <span className="font-mono text-[10.5px] text-[#a78bfa]/70 uppercase tracking-widest">IntentGrid AI · Llama</span>
                 {turn.tokens !== null && (
                   <span className="ml-auto font-mono text-[10px] text-stone-300 dark:text-white/20">
                     {turn.tokens.toLocaleString()} токенов
@@ -393,7 +393,7 @@ export default function IntentHubPage() {
                 <div className="flex h-5 w-5 items-center justify-center rounded-md bg-[#a78bfa]/15">
                   <span className="text-[11px] animate-spin inline-block">⚙</span>
                 </div>
-                <span className="font-mono text-[10.5px] text-[#a78bfa]/70 uppercase tracking-widest">Birge AI · Llama</span>
+                <span className="font-mono text-[10.5px] text-[#a78bfa]/70 uppercase tracking-widest">IntentGrid AI · Llama</span>
               </div>
               {/* Running neon line */}
               <div className="relative h-[2px] w-full overflow-hidden bg-black/[0.05] dark:bg-white/[0.04]">

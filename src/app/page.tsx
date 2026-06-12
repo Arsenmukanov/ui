@@ -210,7 +210,7 @@ function AuthModal({ onClose }: { onClose: () => void }) {
             B
           </div>
           <div>
-            <p className="text-[15px] font-bold text-stone-900 dark:text-white">Birge</p>
+            <p className="text-[15px] font-bold text-stone-900 dark:text-white">IntentGrid</p>
             <p className="text-[11px] text-stone-400 dark:text-white/35">Коллективные закупки · Алматы</p>
           </div>
         </div>
@@ -303,7 +303,7 @@ function AuthModal({ onClose }: { onClose: () => void }) {
 
               <p className="mt-4 text-center text-[11px] leading-relaxed text-stone-300 dark:text-white/20">
                 Нажимая «Получить код», вы принимаете{" "}
-                <span className="text-[#FF6363]/65">Условия использования</span> Birge
+                <span className="text-[#FF6363]/65">Условия использования</span> IntentGrid
               </p>
             </div>
           )}
@@ -523,7 +523,7 @@ export default function BirgeLanding() {
           <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#FF6363] text-[14px] font-bold text-white shadow-[0_4px_14px_rgba(255,99,99,0.38)]">
             B
           </div>
-          <span className="text-[15px] font-bold tracking-tight text-stone-900 dark:text-white">Birge</span>
+            <span className="text-[15px] font-bold tracking-tight text-stone-900 dark:text-white">IntentGrid</span>
           <span className="rounded-full border border-[#FF6363]/25 bg-[#FF6363]/[0.08] px-2 py-0.5 font-mono text-[9px] text-[#FF6363]">
             BETA
           </span>
@@ -570,7 +570,7 @@ export default function BirgeLanding() {
         </h1>
 
         <p className="mx-auto mt-5 max-w-[480px] text-[15px] leading-relaxed text-stone-500 dark:text-white/45">
-          Объединяйте покупательную силу с жителями Алматы. Когда набирается нужное количество — Birge активирует оптовую цену. До&nbsp;−40% от розницы.
+          Объединяйте покупательную силу с жителями Алматы. Когда набирается нужное количество — IntentGrid активирует оптовую цену. До&nbsp;−40% от розницы.
         </p>
 
         {/* CTA buttons */}
@@ -615,15 +615,15 @@ export default function BirgeLanding() {
         <div className="grid gap-5 sm:grid-cols-2">
           <div className="rounded-3xl border p-7 backdrop-blur-md transition-colors duration-300 space-y-6 border-black/[0.05] bg-white/60 shadow-[0_8px_30px_rgba(0,0,0,0.04)] dark:border-white/[0.07] dark:bg-white/[0.025] dark:shadow-none">
             <HowStep n="01" title="Верифицируй eSIM"
-              desc="Войдите через номер телефона. Birge привязывает профиль к устройству через eSIM ID." />
+              desc="Войдите через номер телефона. IntentGrid привязывает профиль к устройству через eSIM ID." />
             <HowStep n="02" title="Выбирай и вступай"
               desc="Найдите нужный товар среди 120 активных пулов. Нажмите «Вступить» — вы в очереди на оптовую цену." />
           </div>
           <div className="rounded-3xl border p-7 backdrop-blur-md transition-colors duration-300 space-y-6 border-black/[0.05] bg-white/60 shadow-[0_8px_30px_rgba(0,0,0,0.04)] dark:border-white/[0.07] dark:bg-white/[0.025] dark:shadow-none">
             <HowStep n="03" title="Пул набирает участников"
-              desc="Когда количество достигает MOQ, Birge автоматически активирует оптовую цену для всей группы." />
+              desc="Когда количество достигает MOQ, IntentGrid автоматически активирует оптовую цену для всей группы." />
             <HowStep n="04" title="Получай с доставкой"
-              desc="Birge оформляет групповой заказ у поставщика. Доставка в Алматы за 2–3 недели с трекингом." />
+              desc="IntentGrid оформляет групповой заказ у поставщика. Доставка в Алматы за 2–3 недели с трекингом." />
           </div>
         </div>
       </section>
@@ -632,7 +632,7 @@ export default function BirgeLanding() {
       <section id="features" className="relative mx-auto max-w-[940px] px-5 pb-24 sm:px-8">
         <div className="mb-10 text-center">
           <h2 className="text-[26px] font-bold text-stone-900 dark:text-white sm:text-[34px]">
-            Почему Birge?
+            Почему IntentGrid?
           </h2>
           <p className="mt-2 text-[13.5px] text-stone-400 dark:text-white/35">
             Реальные покупатели — реальные заводы — реальная экономия
@@ -644,11 +644,11 @@ export default function BirgeLanding() {
           <FeatureCard icon="🔒" title="Защита eSIM"
             desc="Каждый участник верифицирован через eSIM ID устройства. Никаких фейков и накруток." />
           <FeatureCard icon="🤖" title="ИИ‑поиск DeepSeek"
-            desc="Напишите «хочу черный кожак» — Birge AI найдёт подходящий пул среди 120 активных предложений." />
+            desc="Напишите «хочу черный кожак» — IntentGrid AI найдёт подходящий пул среди 120 активных предложений." />
           <FeatureCard icon="💬" title="Групповой чат пула"
             desc="Каждый пул имеет собственный чат. Обсуждайте товар и координируйте доставку." />
           <FeatureCard icon="📦" title="8 маркетплейсов"
-            desc="Kaspi.kz, Sulpak, Farfetch, Wildberries и другие — в одном месте с единой ценой Birge." />
+            desc="Kaspi.kz, Sulpak, Farfetch, Wildberries и другие — в одном месте с единой ценой IntentGrid." />
           <FeatureCard icon="🇰🇿" title="Алматы — потом страна"
             desc="Стартуем с Алматы. Вы в числе первых, кто формирует коллективный спрос страны." />
         </div>
@@ -693,11 +693,11 @@ export default function BirgeLanding() {
         <div className="mx-auto flex max-w-[940px] flex-col items-center justify-between gap-3 sm:flex-row">
           <div className="flex items-center gap-2">
             <div className="flex h-6 w-6 items-center justify-center rounded-lg bg-[#FF6363] text-[11px] font-bold text-white">B</div>
-            <span className="text-[13px] font-semibold text-stone-700 dark:text-white/60">Birge</span>
+            <span className="text-[13px] font-semibold text-stone-700 dark:text-white/60">IntentGrid</span>
             <span className="text-[11px] text-stone-300 dark:text-white/20">— Коллективные покупки · Алматы</span>
           </div>
           <div className="flex items-center gap-4 text-[11.5px] text-stone-400 dark:text-white/25">
-            <span>© 2026 Birge KZ</span>
+            <span>© 2026 IntentGrid KZ</span>
             <span className="text-stone-200 dark:text-white/10">·</span>
             <span>Политика конфиденциальности</span>
           </div>

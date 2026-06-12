@@ -15,11 +15,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Raycast - Your shortcut to everything",
+  title: "IntentGrid — Коллективные закупки в Алматы",
   description:
     "A collection of powerful productivity tools all within an extendable launcher.",
   openGraph: {
-    title: "Raycast - Your shortcut to everything",
+    title: "IntentGrid — Коллективные закупки в Алматы",
     description:
       "A collection of powerful productivity tools all within an extendable launcher.",
   },

@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import {
   Users, PackageCheck, TrendingUp, ShieldCheck, Sparkles, Send, Flame, MapPin,
-  Brain, Star,
+  Brain, Star, Shirt,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { DealBanner } from "@/components/birge/DealBanner";
@@ -48,7 +48,7 @@ function seedActivity(product: Product): ActivityEvent[] {
   const d = (i: number) => DISTRICTS[(h + i) % DISTRICTS.length];
   const events: ActivityEvent[] = [
     { id: `${product.id}_a1`, kind: "verified", timestamp: minsAgo(170 + (h % 40)),
-      text: "Birge проверил поставщика и зафиксировал оптовую цену" },
+      text: "IntentGrid проверил поставщика и зафиксировал оптовую цену" },
     { id: `${product.id}_a2`, kind: "join", district: d(1), timestamp: minsAgo(96 + (h % 30)),
       text: "Участник вступил в пул" },
     { id: `${product.id}_a3`, kind: "reserve", district: d(2), timestamp: minsAgo(64 + (h % 20)),
@@ -336,7 +336,7 @@ function LlamaRecsBlock({
           <Brain style={{ width: 10, height: 10 }} />
           {aiPowered
             ? "Сгенерировано Llama AI · обновляется при каждом входе"
-            : "Рекомендовано Llama AI на основе вашего профиля · Birge"}
+                  : "Рекомендовано Llama AI на основе вашего профиля · IntentGrid"}
         </p>
       </div>
     </div>
@@ -469,11 +469,11 @@ function SidebarGroupRow({ product, active, hasUnread, onClick }: {
 
 // ─── sidebar ──────────────────────────────────────────────────────────────────
 function Sidebar({ products, cart, view, activeChatId, unread, mobileOpen,
-  onNavClick, onChatSelect, onMobileClose, onWantClick }: {
+  onNavClick, onChatSelect, onMobileClose, onWantClick, onTryOnClick }: {
   products: Product[]; cart: string[]; view: AppView;
   activeChatId: string | null; unread: Set<string>; mobileOpen: boolean;
   onNavClick: (v: AppView) => void; onChatSelect: (id: string) => void;
-  onMobileClose: () => void; onWantClick: () => void;
+  onMobileClose: () => void; onWantClick: () => void; onTryOnClick: () => void;
 }) {
   const cartProducts = products.filter(p => cart.includes(p.id));
 
@@ -493,7 +493,7 @@ function Sidebar({ products, cart, view, activeChatId, unread, mobileOpen,
           <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#FF6363] text-[13px] font-bold text-white">
             B
           </div>
-          <span className="text-[14px] font-bold tracking-tight text-stone-900 dark:text-white">Birge</span>
+          <span className="text-[14px] font-bold tracking-tight text-stone-900 dark:text-white">IntentGrid</span>
           <span className="ml-auto h-2 w-2 animate-pulse rounded-full bg-[#FF6363]" />
         </div>
 
@@ -521,6 +521,13 @@ function Sidebar({ products, cart, view, activeChatId, unread, mobileOpen,
             badge={cart.length > 0 ? String(cart.length) : undefined}
           >
             Мои пулы
+          </SidebarNavBtn>
+          <SidebarNavBtn
+            active={false}
+            onClick={onTryOnClick}
+            icon={<Shirt className="h-3.5 w-3.5" />}
+          >
+            Виртуальная примерка
           </SidebarNavBtn>
         </div>
 
@@ -793,7 +800,7 @@ function ProductModal({ product, inCart, onClose, onJoin }: {
                 </p>
                 <p className="mt-1 text-[11px] text-stone-400 dark:text-white/40">
                   {product.poolCurrent >= product.poolTarget
-                    ? "Birge формирует групповой заказ."
+                    ? "IntentGrid формирует групповой заказ."
                     : `Ещё ${product.poolTarget - product.poolCurrent} участников до оптовой цены.`}
                 </p>
               </div>
@@ -956,7 +963,7 @@ function GroupView({ product, events, onSend }: {
           </button>
         </div>
         <p className="mt-1.5 px-1 text-[9.5px] text-stone-300 dark:text-white/15">
-          Заметки видны всем участникам · модерация Birge
+          Заметки видны всем участникам · модерация IntentGrid
         </p>
       </div>
     </div>
@@ -1246,7 +1253,7 @@ function DashboardPageInner() {
         {/* sidebar */}
         <Sidebar
           products={products} cart={cart} view={view} activeChatId={activeChatId}
-          unread={unreadChats} mobileOpen={sidebarOpen}
+          unread={unreadChats} mobileOpen={sidebarOpen} onTryOnClick={() => router.push("/dashboard/try-on")}
           onNavClick={v => { setView(v); if (v !== "chat") setActiveChatId(null); }}
           onChatSelect={openChat}
           onMobileClose={() => setSidebarOpen(false)}
@@ -1264,7 +1271,7 @@ function DashboardPageInner() {
               </svg>
             </button>
             <div className="flex h-6 w-6 items-center justify-center rounded-md bg-[#FF6363] text-[11px] font-bold text-white">B</div>
-            <span className="text-[14px] font-bold text-stone-900 dark:text-white">Birge</span>
+            <span className="text-[14px] font-bold text-stone-900 dark:text-white">IntentGrid</span>
             {unreadChats.size > 0 && (
               <span className="ml-auto flex h-5 min-w-[20px] items-center justify-center rounded-full bg-[#FF6363] px-1.5 font-mono text-[10px] font-bold text-white">
                 {unreadChats.size}

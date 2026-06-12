@@ -266,7 +266,7 @@ export default function ProductDetailPage() {
                       </p>
                     </div>
                     <div className="flex-1 text-right">
-                      <p className="text-[12px] text-white/30">Цена Birge</p>
+                      <p className="text-[12px] text-white/30">Цена IntentGrid</p>
                       <p className={cn(
                         "mt-0.5 text-[28px] font-bold leading-none",
                         product.formed ? "text-emerald-400" : "text-[#FF6363]"
@@ -321,7 +321,7 @@ export default function ProductDetailPage() {
                     : "border border-white/[0.07] bg-white/[0.025] text-white/45"
                 )}>
                   {product.formed
-                    ? "Групповая закупка уже запущена. Birge формирует заказ."
+                    ? "Групповая закупка уже запущена. IntentGrid формирует заказ."
                     : remaining === 1
                     ? "⚡ Остался 1 участник — следующий замкнёт сделку для всего города!"
                     : `Осталось ${remaining} участников до оптовой цены`}

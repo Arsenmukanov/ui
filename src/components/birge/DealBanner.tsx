@@ -106,7 +106,7 @@ export function DealBanner({ poolId, productName, groupPrice, discount, onClose 
                 <path d="M2 7l3.5 3.5 6.5-7" stroke="white" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </div>
-            <span className="text-[12px] font-semibold text-white/80">Birge · Групповая сделка</span>
+            <span className="text-[12px] font-semibold text-white/80">IntentGrid · Групповая сделка</span>
           </div>
           <button
             onClick={handleClose}
@@ -152,7 +152,7 @@ export function DealBanner({ poolId, productName, groupPrice, discount, onClose 
             <p className="text-[13px] leading-relaxed text-white/60">
               Твоё желание прямо сейчас создало оптовую сделку для{" "}
               <span className="text-white/90 font-medium">всего города</span>.
-              Birge уведомил всех 25 участников о финальной цене.
+              IntentGrid уведомил всех 25 участников о финальной цене.
             </p>
           </div>
 

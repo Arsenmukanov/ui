@@ -23,7 +23,7 @@ function EsimCard({ stage }: { stage: Stage }) {
         <div className="h-8 w-10 rounded-[4px] border border-white/20 bg-gradient-to-br from-white/10 to-white/5" />
         <div className="h-1.5 w-1.5 rounded-full bg-[#FF6363]" />
         <span className="font-mono text-[11px] uppercase tracking-widest text-white/30">
-          eSIM · Birge ID
+          eSIM · IntentGrid ID
         </span>
       </div>
 
@@ -122,7 +122,7 @@ export default function AuthPage() {
             B
           </span>
           <span className="text-xl font-semibold tracking-tight text-white">
-            Birge
+            IntentGrid
           </span>
           <span className="rounded-full border border-white/10 px-2 py-0.5 font-mono text-[10px] uppercase tracking-widest text-white/30">
             beta
