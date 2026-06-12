@@ -1,0 +1,62 @@
+{
+  "title": "Raycast - Your shortcut to everything",
+  "lang": "en",
+  "bodyBg": "rgb(7, 8, 10)",
+  "bodyColor": "rgb(255, 255, 255)",
+  "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+  "bodyFontSize": "16px",
+  "htmlBg": "rgba(0, 0, 0, 0)",
+  "fontFamilies": [
+    "Inter, \"Inter Fallback\", sans-serif",
+    "GeistMono, ui-monospace, SFMono-Regular, \"Roboto Mono\", Menlo, Monaco, \"Liberation Mono\", \"DejaVu Sans Mono\", \"Courier New\", monospace",
+    "\"SF Pro\""
+  ],
+  "colors": [
+    "rgb(255, 255, 255)",
+    "rgb(156, 156, 157)",
+    "rgb(47, 48, 49)",
+    "rgb(106, 107, 108)",
+    "rgba(0, 0, 0, 0)",
+    "rgba(255, 255, 255, 0.4)"
+  ],
+  "backgrounds": [
+    "rgb(7, 8, 10)",
+    "rgba(255, 255, 255, 0.9)",
+    "rgb(230, 230, 230)",
+    "rgb(69, 35, 36)",
+    "rgb(19, 13, 14)",
+    "rgb(255, 255, 255)",
+    "rgba(0, 0, 0, 0.44)"
+  ],
+  "fontLinks": [
+    "https://www.raycast.com/_next/static/css/80f9c2fc1a177881.css",
+    "https://www.raycast.com/_next/static/css/13d7c099d5cf5edd.css",
+    "https://www.raycast.com/_next/static/css/f1de5538ee4eef17.css",
+    "https://www.raycast.com/_next/static/css/5038a0f8e1dbb537.css",
+    "https://www.raycast.com/_next/static/css/88cec015e89afcfe.css",
+    "https://www.raycast.com/_next/static/css/af9f5781b0bfa376.css",
+    "https://www.raycast.com/_next/static/css/a59e492e46719f4d.css",
+    "https://www.raycast.com/_next/static/css/4b9ae64dfe6b13c7.css",
+    "https://www.raycast.com/_next/static/css/3563776b487bdaf8.css",
+    "https://www.raycast.com/_next/static/css/daa5c66cd12da278.css",
+    "https://www.raycast.com/_next/static/css/693b2155f5de85b5.css",
+    "https://www.raycast.com/_next/static/css/467af547d1448fcc.css",
+    "https://www.raycast.com/_next/static/css/e4f18a234f9d4400.css",
+    "https://www.raycast.com/_next/static/css/522dafa8852fa032.css",
+    "https://www.raycast.com/_next/static/css/75b1cd5a5ffd9cd7.css",
+    "https://www.raycast.com/_next/static/css/a405bfcbd0b1a3ab.css"
+  ],
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.raycast.com/favicon-production.png",
+      "sizes": ""
+    }
+  ],
+  "meta": {
+    "description": "A collection of powerful productivity tools all within an extendable launcher.",
+    "ogTitle": "Raycast - Your shortcut to everything",
+    "ogDescription": "A collection of powerful productivity tools all within an extendable launcher.",
+    "ogImage": "https://www.raycast.com/opengraph-image-pwu6ef.png?7385e23163a01717"
+  }
+}

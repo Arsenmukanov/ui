@@ -1,0 +1,1157 @@
+{
+  "images": [
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FfeatureBackground.7492bde9.png&w=1920&q=100",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FfeatureBackground.7492bde9.png&w=1920&q=100 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2FfeatureBackground.7492bde9.png&w=3840&q=100 2x",
+      "alt": "Frame Background Image",
+      "width": 1793,
+      "height": 1011,
+      "parentClasses": "Features_frameInner__2Z6Vc",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwallpaper.f51cbd64.png&w=32&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwallpaper.f51cbd64.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwallpaper.f51cbd64.png&w=48&q=70 2x",
+      "alt": "mini version of desktop wallpaper image that is in the clipboard history",
+      "width": 32,
+      "height": 14,
+      "parentClasses": "RaycastWindow_icon__LIGo9",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmangos.6b2d28e6.jpeg&w=32&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmangos.6b2d28e6.jpeg&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmangos.6b2d28e6.jpeg&w=48&q=70 2x",
+      "alt": "mini version of picture of two mangos",
+      "width": 32,
+      "height": 21,
+      "parentClasses": "RaycastWindow_icon__LIGo9",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmagic.1bc3e3ac.jpeg&w=32&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmagic.1bc3e3ac.jpeg&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmagic.1bc3e3ac.jpeg&w=48&q=70 2x",
+      "alt": "mini version of a magician with a magic stick and a hat",
+      "width": 32,
+      "height": 18,
+      "parentClasses": "RaycastWindow_icon__LIGo9",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmagic-at-your-fingertips.10b9ee35.png&w=32&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmagic-at-your-fingertips.10b9ee35.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmagic-at-your-fingertips.10b9ee35.png&w=48&q=70 2x",
+      "alt": "mini version of magic at your fingertips screenshot",
+      "width": 32,
+      "height": 16,
+      "parentClasses": "RaycastWindow_icon__LIGo9",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=32&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=48&q=70 2x",
+      "alt": "Clipboard History Command Icon",
+      "width": 32,
+      "height": 32,
+      "parentClasses": "RaycastWindow_commandName__TONNr",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-package-bg.84229341.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-package-bg.84229341.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-package-bg.84229341.png&w=48&q=70 2x",
+      "alt": "Store Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=32&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=48&q=70 2x",
+      "alt": "Store Icon",
+      "width": 32,
+      "height": 32,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-file-search-16.51137efe.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-file-search-16.51137efe.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-file-search-16.51137efe.png&w=48&q=70 2x",
+      "alt": "Search Files Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalendar-extension-dark.4117f5df.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalendar-extension-dark.4117f5df.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalendar-extension-dark.4117f5df.png&w=48&q=70 2x",
+      "alt": "Calendar Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdictionary-extension-16.a768f3b0.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdictionary-extension-16.a768f3b0.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdictionary-extension-16.a768f3b0.png&w=48&q=70 2x",
+      "alt": "Dictionary Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-calculator-history.a26c44ed.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-calculator-history.a26c44ed.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-calculator-history.a26c44ed.png&w=48&q=70 2x",
+      "alt": "Dictionary Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalendar-extension-dark.4117f5df.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalendar-extension-dark.4117f5df.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalendar-extension-dark.4117f5df.png&w=48&q=70 2x",
+      "alt": "Calendar Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=32&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-clipboard-history.fa06c2bb.png&w=48&q=70 2x",
+      "alt": "Store Icon",
+      "width": 32,
+      "height": 32,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-file-search-16.51137efe.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-file-search-16.51137efe.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommand-file-search-16.51137efe.png&w=48&q=70 2x",
+      "alt": "Search Files Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdictionary-extension-16.a768f3b0.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdictionary-extension-16.a768f3b0.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdictionary-extension-16.a768f3b0.png&w=48&q=70 2x",
+      "alt": "Dictionary Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fweb-google.4d4566ad.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fweb-google.4d4566ad.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fweb-google.4d4566ad.png&w=48&q=70 2x",
+      "alt": "Google Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fweb-duckduckgo.163fb12f.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fweb-duckduckgo.163fb12f.png&w=32&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fweb-duckduckgo.163fb12f.png&w=48&q=70 2x",
+      "alt": "Duck Duck Go Icon",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "CalculatorTimeShowcase_icon__2_II2",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Flinear-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Flinear-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Flinear-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Flinear-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Flinear-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Flinear-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-translate-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-translate-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-translate-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-translate-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-translate-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-translate-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fspotify-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fspotify-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fspotify-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fspotify-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fspotify-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fspotify-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Farc-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Farc-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Farc-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Farc-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Farc-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Farc-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftiny-png-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftiny-png-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftiny-png-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftiny-png-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftiny-png-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftiny-png-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2F1password-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2F1password-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2F1password-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2F1password-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2F1password-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2F1password-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fjira-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fjira-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fjira-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fjira-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fjira-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fjira-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fslack-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fslack-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fslack-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fslack-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fslack-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fslack-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fzoom-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fzoom-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fzoom-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fzoom-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fzoom-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fzoom-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftimers-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftimers-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftimers-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftimers-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftimers-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftimers-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fpomodoro-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fpomodoro-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fpomodoro-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fpomodoro-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fpomodoro-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fpomodoro-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fnotion-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fnotion-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fnotion-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fnotion-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fnotion-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fnotion-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftodoist-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftodoist-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftodoist-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftodoist-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftodoist-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Ftodoist-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-search-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-search-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-search-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-search-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-search-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-search-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fobsidian-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fobsidian-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fobsidian-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fobsidian-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fobsidian-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fobsidian-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-chrome-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-chrome-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-chrome-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-chrome-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-chrome-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fgoogle-chrome-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fcleanshotx-icon.png&w=64&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fcleanshotx-icon.png&w=64&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fcleanshotx-icon.png&w=128&q=70 2x",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "parentClasses": "ExtensionCard_header__Mx3up",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fcleanshotx-web.png&w=384&q=70",
+      "srcset": "/_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fcleanshotx-web.png&w=384&q=70 1x, /_next/image?url=https%3A%2F%2Fmisc-assets.raycast.com%2Fextension-cards%2Fcleanshotx-web.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 384,
+      "parentClasses": "ExtensionCard_card__g21uG",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmore-extensions.8dc6c008.png&w=384&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmore-extensions.8dc6c008.png&w=384&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmore-extensions.8dc6c008.png&w=750&q=70 2x",
+      "alt": "",
+      "width": 384,
+      "height": 441,
+      "parentClasses": "ExtensionHighlight_browseMore__7PHBV",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=1080&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=1080&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=1920&q=70 2x",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "parentClasses": "AIShowCase_imageWrapper__UiSyR",
+      "position": "absolute",
+      "zIndex": "-1"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=1080&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=1080&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=1920&q=70 2x",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "parentClasses": "AIShowCase_desktop__kNfH_",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fquick-ai-mobile.a1c4047f.png&w=3840&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fquick-ai-mobile.a1c4047f.png&w=1080&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fquick-ai-mobile.a1c4047f.png&w=3840&q=70 2x",
+      "alt": "",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "AIShowCase_mobile__AJ3wN",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fguillermo.1ede87e2.png&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fguillermo.1ede87e2.png&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fguillermo.1ede87e2.png&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 48,
+      "height": 48,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b Testimonials_active__t",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmkbhd.3978890d.jpg&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmkbhd.3978890d.jpg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmkbhd.3978890d.jpg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 48,
+      "height": 48,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b is-in-view",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fkoen.6d1f621a.png&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fkoen.6d1f621a.png&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fkoen.6d1f621a.png&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b is-in-view",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Favstorm.501925b2.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Favstorm.501925b2.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Favstorm.501925b2.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fadamwathan.7d406127.png&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fadamwathan.7d406127.png&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fadamwathan.7d406127.png&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwesbos.9d09a8a6.png&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwesbos.9d09a8a6.png&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwesbos.9d09a8a6.png&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fridd.33ab2cf2.png&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fridd.33ab2cf2.png&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fridd.33ab2cf2.png&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmxstbr.500c6710.png&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmxstbr.500c6710.png&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmxstbr.500c6710.png&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fzachholman.4b5fe06c.png&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fzachholman.4b5fe06c.png&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fzachholman.4b5fe06c.png&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjustansub.9b20ee4a.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjustansub.9b20ee4a.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjustansub.9b20ee4a.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fthekitze.bf1fb689.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fthekitze.bf1fb689.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fthekitze.bf1fb689.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflornkm.80084690.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflornkm.80084690.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflornkm.80084690.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpugson.7221ae03.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpugson.7221ae03.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpugson.7221ae03.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freece_dev.c2c210ab.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freece_dev.c2c210ab.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freece_dev.c2c210ab.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmrncst.57e56abb.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmrncst.57e56abb.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmrncst.57e56abb.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FUltraLinx.9e713da6.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FUltraLinx.9e713da6.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2FUltraLinx.9e713da6.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupinthezone.41e5fa80.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupinthezone.41e5fa80.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupinthezone.41e5fa80.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsulco.a1f04db6.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsulco.a1f04db6.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsulco.a1f04db6.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fiamneubert.db5589d6.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fiamneubert.db5589d6.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fiamneubert.db5589d6.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwebjac.fc227ab7.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwebjac.fc227ab7.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwebjac.fc227ab7.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fgavmn.0d1ce528.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fgavmn.0d1ce528.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fgavmn.0d1ce528.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fisabelsoasa.c147d05d.jpg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fisabelsoasa.c147d05d.jpg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fisabelsoasa.c147d05d.jpg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsteventey.cf42b43e.jpeg&w=96&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsteventey.cf42b43e.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsteventey.cf42b43e.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 0,
+      "height": 0,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FAdamWhitcroft.8b7c60bb.jpeg&w=48&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FAdamWhitcroft.8b7c60bb.jpeg&w=48&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2FAdamWhitcroft.8b7c60bb.jpeg&w=96&q=70 2x",
+      "alt": "Avatar",
+      "width": 48,
+      "height": 48,
+      "parentClasses": "Testimonials_embla__slide__fUmrA Testimonials_card__QDr9b is-in-view",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnotion.13382e38.png&w=128&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnotion.13382e38.png&w=128&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnotion.13382e38.png&w=256&q=70 2x",
+      "alt": "iMessage 2FA Raycast Extension command icon",
+      "width": 128,
+      "height": 128,
+      "parentClasses": "Testimonials_icon__SZLwH",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsnippets-blue-glass.3f8eb367.png&w=828&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsnippets-blue-glass.3f8eb367.png&w=828&q=90 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsnippets-blue-glass.3f8eb367.png&w=1920&q=90 2x",
+      "alt": "Blue glass-effect visual backdrop",
+      "width": 801,
+      "height": 644,
+      "parentClasses": "Automation_top__n4uSt",
+      "position": "absolute",
+      "zIndex": "0"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fquicklinks-showcase.4179f21c.png&w=640&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fquicklinks-showcase.4179f21c.png&w=640&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fquicklinks-showcase.4179f21c.png&w=1200&q=70 2x",
+      "alt": "Screenshot of Raycast showcasing the Figma Scratchad Quick Link",
+      "width": 640,
+      "height": 228,
+      "parentClasses": "Automation_left__huWQf Automation_card__7Lygc",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fraycast-notes.d46cb687.png&w=3840&q=90 3840w",
+      "alt": "Raycast Notes",
+      "width": 720,
+      "height": 720,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "relative",
+      "zIndex": "1"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fflight-tracker.41d98c94.png&w=3840&q=90 3840w",
+      "alt": "Flight Tracker",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalculator.d0b6fc01.png&w=3840&q=90 3840w",
+      "alt": "Calculator",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffile-search.cc18c68b.png&w=3840&q=90 3840w",
+      "alt": "File Search",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscript-commands.9e5497a7.png&w=3840&q=90 3840w",
+      "alt": "Script Commands",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwindow-management.42db743b.png&w=3840&q=90 3840w",
+      "alt": "Window Management",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fschedule.ff46670c.png&w=3840&q=90 3840w",
+      "alt": "My Schedule",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freminders.68fbffbc.png&w=3840&q=90 3840w",
+      "alt": "Apple Reminders",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftranslator.5ac0ae60.png&w=3840&q=90 3840w",
+      "alt": "Translation",
+      "width": 720,
+      "height": 720,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffocus.4af7b56f.png&w=3840&q=90 3840w",
+      "alt": "Raycast Focus",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscreenshot-search.bf4d4d93.png&w=3840&q=90 3840w",
+      "alt": "Search Screenshots",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=750&q=90",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=384&q=90 384w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=640&q=90 640w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=750&q=90 750w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=828&q=90 828w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=1080&q=90 1080w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=1200&q=90 1200w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=1920&q=90 1920w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=2048&q=90 2048w, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femoji-picker.fd3ad392.png&w=3840&q=90 3840w",
+      "alt": "Search Emojis and Symbols",
+      "width": 720,
+      "height": 719,
+      "parentClasses": "FeatureWall_desktop__y7X6D",
+      "position": "absolute",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommunity-background.31147d7b.png&w=828&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommunity-background.31147d7b.png&w=828&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcommunity-background.31147d7b.png&w=1920&q=70 2x",
+      "alt": "Background image",
+      "width": 828,
+      "height": 665,
+      "parentClasses": "CommunitySection_container__8ZibF",
+      "position": "absolute",
+      "zIndex": "-1"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/NZwqx_dS-k0/hqdefault.jpg",
+      "srcset": "",
+      "alt": "Introducing Raycast Focus",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/W9FPWzorLyI/hqdefault.jpg",
+      "srcset": "",
+      "alt": "Mastering Quicklinks in Raycast",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/6knS3y39f7k/hqdefault.jpg",
+      "srcset": "",
+      "alt": "Raycast Notes is Finally Out",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/A4bewhG4724/hqdefault.jpg",
+      "srcset": "",
+      "alt": "We Tested Apple's New Window Management Against Raycast",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/yR2hnn7Ghko/hqdefault.jpg",
+      "srcset": "",
+      "alt": "You MUST change these Raycast settings ⚙️",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/NuIpZoQwuVY/hqdefault.jpg",
+      "srcset": "",
+      "alt": "101 Things You Can Do With Raycast",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/qobDloop1bg/hqdefault.jpg",
+      "srcset": "",
+      "alt": "7 more Raycast tricks to level up your productivity",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/HDQIvbLCF7Y/hqdefault.jpg",
+      "srcset": "",
+      "alt": "Kitze shows Pedro his Raycast setup in Barcelona",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/_DxukQdW1yg/hqdefault.jpg",
+      "srcset": "",
+      "alt": "12 months of Raycast Pro 🎉",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/m5MDv9qwhU8/hqdefault.jpg",
+      "srcset": "",
+      "alt": "Max Stoiber Owns His Workflow with Raycast",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/4Hi21ZpdrOc/hqdefault.jpg",
+      "srcset": "",
+      "alt": "Introducing Raycast AI Presets",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/_P1b00n12PU/hqdefault.jpg",
+      "srcset": "",
+      "alt": "All About Raycast Snippets: Stop Repeating Yourself!",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/RFwumqHLc8Y/hqdefault.jpg",
+      "srcset": "",
+      "alt": "Introducing a revamped AI Chat",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/OHuLnaY7Nxs/hqdefault.jpg",
+      "srcset": "",
+      "alt": "He's a Raycast newbie. What can he do?",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/Xc262WTsZoU/hqdefault.jpg",
+      "srcset": "",
+      "alt": "How we built the best emoji picker 🤖",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/UUPStiOLKlU/hqdefault.jpg",
+      "srcset": "",
+      "alt": "What's in Wes Bos's Raycast",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/9KvmDCy23g0/hqdefault.jpg",
+      "srcset": "",
+      "alt": "9 hidden Raycast tricks to up your game",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://i.ytimg.com/vi/oy8jtxl7c2I/hqdefault.jpg",
+      "srcset": "",
+      "alt": "Our Extension Picks for UI Developers",
+      "width": 480,
+      "height": 360,
+      "parentClasses": "YoutubeCarousel_placeholder__lKCI7",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://www.raycast.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=828&q=70",
+      "srcset": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=828&q=70 1x, /_next/image?url=%2F_next%2Fstatic%2Fmedia%2FisolatedCube.0cfa31f6.png&w=1920&q=70 2x",
+      "alt": "",
+      "width": 828,
+      "height": 828,
+      "parentClasses": "Footer_container__6pNfo",
+      "position": "absolute",
+      "zIndex": "auto"
+    }
+  ],
+  "videos": [],
+  "backgroundImages": [],
+  "svgCount": 156
+}

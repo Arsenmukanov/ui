@@ -1,0 +1,180 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
+    monospace;
+  --font-heading: var(--font-sans);
+
+  --color-ray-bg: var(--ray-bg);
+  --color-ray-red: var(--ray-red);
+  --color-ray-text-dim: var(--ray-text-dim);
+  --color-ray-text-dimmer: var(--ray-text-dimmer);
+
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Raycast is a dark-only site — map tokens directly to its palette. */
+:root {
+  --ray-bg: #07080a;
+  --ray-red: #ff6363;
+  --ray-text-dim: rgb(156, 156, 157);
+  --ray-text-dimmer: rgb(106, 107, 108);
+
+  --background: #07080a;
+  --foreground: #ffffff;
+  --card: rgba(255, 255, 255, 0.03);
+  --card-foreground: #ffffff;
+  --popover: #16181d;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #07080a;
+  --secondary: rgba(255, 255, 255, 0.08);
+  --secondary-foreground: #ffffff;
+  --muted: rgba(255, 255, 255, 0.05);
+  --muted-foreground: rgb(156, 156, 157);
+  --accent: rgba(255, 255, 255, 0.08);
+  --accent-foreground: #ffffff;
+  --destructive: #ff6363;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.12);
+  --ring: rgba(255, 255, 255, 0.3);
+  --chart-1: #ff6363;
+  --chart-2: #56c2ff;
+  --chart-3: #59d499;
+  --chart-4: #ffc531;
+  --chart-5: #9b87f5;
+  --radius: 0.75rem;
+  --sidebar: #0c0e12;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ff6363;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(255, 255, 255, 0.08);
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: rgba(255, 255, 255, 0.3);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+    background: var(--ray-bg);
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: rgba(255, 99, 99, 0.35);
+  }
+}
+
+@layer utilities {
+  /* Diagonal red light-streaks used behind the hero & section accents. */
+  .ray-streaks {
+    background:
+      repeating-linear-gradient(
+        115deg,
+        transparent 0px,
+        transparent 60px,
+        rgba(255, 70, 70, 0.0) 60px,
+        rgba(255, 60, 60, 0.55) 90px,
+        rgba(255, 40, 40, 0.65) 130px,
+        rgba(120, 20, 30, 0.2) 175px,
+        transparent 200px,
+        transparent 260px
+      );
+    filter: blur(28px) saturate(1.1);
+  }
+
+  /* Faint dotted/keyboard grid fade-to-dark mask. */
+  .ray-fade-mask {
+    -webkit-mask-image: radial-gradient(
+      120% 120% at 50% 40%,
+      #000 25%,
+      transparent 72%
+    );
+    mask-image: radial-gradient(
+      120% 120% at 50% 40%,
+      #000 25%,
+      transparent 72%
+    );
+  }
+
+  .ray-section-title {
+    @apply text-center text-[28px] font-semibold tracking-tight text-white sm:text-[32px];
+  }
+  .ray-section-subtitle {
+    @apply text-center text-[28px] font-semibold tracking-tight text-ray-text-dim sm:text-[32px];
+  }
+
+  .ray-card {
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+  }
+
+  .ray-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .ray-no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes ray-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
